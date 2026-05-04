@@ -1,0 +1,14 @@
+groq
+python-dotenv
+edge-tts
+pygame
+rich
+SpeechRecognition
+pyaudio
+psutil
+requests
+pymongo
+numpy
+scipy
+librosa
+scikit-learn
